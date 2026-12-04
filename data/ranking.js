@@ -1,5 +1,5 @@
 window.RANKING_DATA = {
-  "updatedAt": "2026-12-03T16:15:14.250Z",
+  "updatedAt": "2026-12-04T09:04:45.827Z",
   "players": [
     {
       "name": "chj7",
